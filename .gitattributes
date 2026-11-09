@@ -1,0 +1,15 @@
+* text=auto eol=lf
+
+# Keep the supplied archive members byte-for-byte for provenance checks.
+data/summary.json -text
+data/rtl_model_weights.json -text
+data/rtl_test_vectors.csv -text
+data/fixed_point_metrics.csv -text
+data/validation_metrics.csv -text
+data/test_metrics.csv -text
+data/validation_fixed_metrics.csv -text
+data/test_fixed_metrics.csv -text
+data/split_manifest.csv -text
+data/validation_search.csv -text
+data/training_candidates.csv -text
+data/dataset_audit.csv -text
