@@ -1,0 +1,3 @@
+model,quantization_MAE_pp,quantization_max_pp,fixed_test_corrupted_RMSE_pp,observed_peak_accumulator_abs,observed_signed_bits_min
+Ridge,0.15151912636937984,0.22939727224556838,2.9772265986984814,817335,21
+TinyMLP,0.001633990438205763,0.008293886260613004,2.6580518320977364,19609245399202,46

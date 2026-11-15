@@ -1,0 +1,9 @@
+model,clean_weight,weighting,iterations,seconds,warnings
+Ridge,1.0,sample_weight,,0.05887201600000935,
+Ridge,3.0,sample_weight,,0.024660036999989643,
+Ridge,6.0,sample_weight,,0.02410450200000014,
+Ridge,12.0,sample_weight,,0.02319407099992077,
+TinyMLP,1.0,weighted_bootstrap,65.0,8.102010113999995,Stochastic Optimizer: Maximum iterations (65) reached and the optimization hasn't converged yet.
+TinyMLP,3.0,weighted_bootstrap,65.0,6.643610722000062,Stochastic Optimizer: Maximum iterations (65) reached and the optimization hasn't converged yet.
+TinyMLP,6.0,weighted_bootstrap,65.0,8.073562055000025,Stochastic Optimizer: Maximum iterations (65) reached and the optimization hasn't converged yet.
+TinyMLP,12.0,weighted_bootstrap,65.0,6.586955228000079,Stochastic Optimizer: Maximum iterations (65) reached and the optimization hasn't converged yet.

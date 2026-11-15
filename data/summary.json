@@ -1,0 +1,52 @@
+{
+  "data_source_doi": "10.17632/wykht8y7tg.1",
+  "accepted_drive_runs": 44,
+  "native_measured_points": 3599748,
+  "train_augmented_rows": 1587000,
+  "fit_rows": 180000,
+  "validation_augmented_rows": 612392,
+  "test_augmented_rows": 693440,
+  "train_families": [
+    "cycle1",
+    "cycle2",
+    "cycle3",
+    "cycle4",
+    "hwfet",
+    "us06"
+  ],
+  "validation_families": [
+    "udds"
+  ],
+  "test_families": [
+    "la92",
+    "nn"
+  ],
+  "selection": "TinyMLP",
+  "test_audit_pass": true,
+  "recommendation": "TinyMLP",
+  "tuned_candidates": {
+    "Ridge": {
+      "clean_weight": 1.0,
+      "gain": 0.85,
+      "eligible": true,
+      "validation_fixed_rmse_pp": 3.291986279263096,
+      "validation_fixed_clean_mae_pp": 0.4925394400635762
+    },
+    "TinyMLP": {
+      "clean_weight": 6.0,
+      "gain": 0.75,
+      "eligible": true,
+      "validation_fixed_rmse_pp": 2.8630248976939154,
+      "validation_fixed_clean_mae_pp": 0.501119465511952
+    }
+  },
+  "test_selected_fixed_corrupted_rmse_pp": 2.6580518320977364,
+  "test_selected_fixed_clean_mae_pp": 0.46830691790680623,
+  "test_reused_from_v1": true,
+  "test_cc_corrupted_rmse_pp": 3.1003793292194963,
+  "test_selected_corrupted_rmse_pp": 2.658100472899627,
+  "relative_corrupted_rmse_improvement_percent": 14.26531431659398,
+  "test_selected_all_mae_pp": 2.2172549749632138,
+  "test_selected_clean_mae_pp": 0.46862867266296293,
+  "scope": "Measured single-cell drive data; simulated initial-SOC/current/capacity errors; nominal-capacity logged-Ah SOC reference; validation-only tuning; re-evaluated prior held-out test profiles, not a fresh blind test; no hardware results."
+}

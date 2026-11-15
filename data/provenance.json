@@ -1,0 +1,17 @@
+{
+  "bundle_sha256": "74ccfe0a44eaba43a26bbd67686db146d365e552f670f1a0e819a8ac5925d107",
+  "members_sha256": {
+    "summary.json": "c176d5c8a383e5e60645febae9b66f9a891e9dff07353ee85806a945e2c11eaa",
+    "rtl_model_weights.json": "3ada002d666d7dc3d8b20f6a60fb2ac6fbdc2ec88c35cdf804cf7b4b5bf49440",
+    "rtl_test_vectors.csv": "f1cb1aaf0a695e2114824398bc423a0eec5c093ae487b6fa7e7aa451f177d2b5",
+    "fixed_point_metrics.csv": "a9100fe716224531dc421fee7fcc248ecf23c8737ce4a275ce2922a1eb5ac6c8",
+    "validation_metrics.csv": "9b8a613b34d7f2fa19ce3b115ce6a7c67ad84fc117fca620fc08a7a3c77f8b4c",
+    "test_metrics.csv": "7cc2d647b35d0c9ae79a097783363abaad1bca16f87dba39e2100e7ea877df6d",
+    "validation_fixed_metrics.csv": "02a664f6f3d62d8ce4558cdc8c057e57e18534f6f896f28932735bdb0162b93e",
+    "test_fixed_metrics.csv": "3aca3cda34f8d76ea86c70ab5c9a4471dedb058d301259f2971a47f77e237644",
+    "split_manifest.csv": "69dc2dc8752af1f21dc080f6afefa619b7fe698074ab1ab28ff81ad4bfdeaf17",
+    "validation_search.csv": "b645cdd704688d07853e86c4cd92025dba4b53a99ab8cd8e8820488bbdabb0e1",
+    "training_candidates.csv": "ddef2db3224454de7ad9e2d54fb1d068c81b98b1b95f6f621f1561e0598599dd",
+    "dataset_audit.csv": "e651800d0c40c90c2b94a65b72713f4a7bb06e652c5dabb9e13d88039e3ff739"
+  }
+}
