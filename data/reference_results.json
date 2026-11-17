@@ -1,0 +1,92 @@
+{
+  "model": "TinyMLP",
+  "bounds": {
+    "w0_bits": 16,
+    "w1_bits": 20,
+    "w0_product_abs_max": 1027235000,
+    "hidden_abs_max_by_neuron": [
+      44511154,
+      1048033068,
+      579469096,
+      479303281,
+      516178554,
+      567423219,
+      866507204,
+      1989028651
+    ],
+    "hidden_affine_intervals": [
+      [
+        -42020786,
+        15809582
+      ],
+      [
+        -570120516,
+        427156036
+      ],
+      [
+        -374180536,
+        435767096
+      ],
+      [
+        -427600527,
+        410793377
+      ],
+      [
+        -305558086,
+        406728554
+      ],
+      [
+        -219240109,
+        206359555
+      ],
+      [
+        -200496188,
+        383669508
+      ],
+      [
+        -951857651,
+        635812165
+      ]
+    ],
+    "hidden_signed_bits": 32,
+    "activated_signed_bits": 31,
+    "output_abs_max_q48": 720132529748651,
+    "output_signed_bits": 51,
+    "fused_sum_abs_max_q24": 59700460,
+    "cc_reciprocals": [
+      1766930,
+      1859926,
+      1682790,
+      1766930
+    ],
+    "cc_area_abs_max": 1073741760000
+  },
+  "ml": {
+    "real": 512,
+    "generated": 554,
+    "exact_relu_neurons": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "max_folded_float_delta_fraction": 3.3306690738754696e-16
+  },
+  "estimator": {
+    "generated_samples": 10073,
+    "generated_configurations": 11,
+    "generated_inferences": 181,
+    "long_run": {
+      "steps": 360000,
+      "hours": 10,
+      "current_mA": 32000,
+      "error_fraction": 1.2451487558702863e-05,
+      "bound_fraction": 3.1388731613901655e-05,
+      "overflow": false
+    }
+  }
+}

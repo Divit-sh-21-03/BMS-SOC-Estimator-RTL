@@ -1,0 +1,17 @@
+{
+  "trace_id": "la92_001",
+  "source_url": "https://raw.githubusercontent.com/fededc88/Panasonic-18650PF-Data/master/-10degC/Drive%20Cycles/06-07-17_08.39%20n10degC_LA92_Pan18650PF.mat",
+  "source_sha256": "360f05f5919e5e1b4a83fe293df9e340eb1b1a3649e966aec64aebcbf10857e6",
+  "initial_soc": 1,
+  "capacity_mAh": 2900,
+  "raw_points_total": 69568,
+  "source_start_row_zero_based": 120,
+  "start_time_us": 7140006997,
+  "samples": 2048,
+  "inferences": 207,
+  "duration_us": 206596003,
+  "min_delta_us_after_first": 92999,
+  "max_delta_us": 1990997,
+  "max_delta_vs_analog_cc_soc_fraction": 8.635058804773443e-06,
+  "max_unrounded_delta_vs_analog_cc_soc_fraction": 1.101035845607612e-06
+}
