@@ -1,0 +1,2 @@
+# Internal register paths for an OOC core. No parent-shell I/O timing is modeled.
+create_clock -name core_clk -period BMS_CLOCK_NS [get_ports clk]
