@@ -1,0 +1,11 @@
+architecture,stage,part,top,period_ns,target_mhz,scope,directive,luts,ffs,dsp48,bram36_tiles,wns_ns,tns_ns,whs_ns,ths_ns,timing_met,evidence
+board,synthesis,xc7s15ftgb196-1,edge_bms_demo,20.0,50.0,board,Default,600.0,363.0,8.0,0.0,11.338,0.0,0.007,0.0,,reports/VIVADO_REPORTS.md#xc7s15ftgb196-1-board-20ns-Default
+board,route,xc7s15ftgb196-1,edge_bms_demo,20.0,50.0,board,Default,562.0,363.0,8.0,0.0,9.488,0.0,0.037,0.0,True,reports/VIVADO_REPORTS.md#xc7s15ftgb196-1-board-20ns-Default
+parallel,synthesis,xc7s15ftgb196-1,bms_estimator,10.0,100.0,io_model,Default,4833.0,2334.0,18.0,0.0,0.651,0.0,-0.106,-15.266,,reports/VIVADO_REPORTS.md#xc7s15ftgb196-1-parallel-10ns-Default
+parallel,route,xc7s15ftgb196-1,bms_estimator,10.0,100.0,io_model,Default,4200.0,2288.0,18.0,0.0,0.484,0.0,-0.302,-17.683,False,reports/VIVADO_REPORTS.md#xc7s15ftgb196-1-parallel-10ns-Default
+parallel,synthesis,xc7s15ftgb196-1,bms_estimator,10.0,100.0,internal,Default,4833.0,2334.0,18.0,0.0,0.525,0.0,0.275,0.0,,reports/VIVADO_REPORTS.md#xc7s15ftgb196-1-parallel-10ns-Default-internal
+parallel,route,xc7s15ftgb196-1,bms_estimator,10.0,100.0,internal,Default,4202.0,2288.0,18.0,0.0,0.478,0.0,0.127,0.0,True,reports/VIVADO_REPORTS.md#xc7s15ftgb196-1-parallel-10ns-Default-internal
+serial,synthesis,xc7s15ftgb196-1,bms_estimator,10.0,100.0,io_model,Default,544.0,380.0,8.0,0.0,1.057,0.0,-0.106,-13.0,,reports/VIVADO_REPORTS.md#xc7s15ftgb196-1-serial-10ns-Default
+serial,route,xc7s15ftgb196-1,bms_estimator,10.0,100.0,io_model,Default,508.0,380.0,8.0,0.0,1.038,0.0,-0.302,-14.126,False,reports/VIVADO_REPORTS.md#xc7s15ftgb196-1-serial-10ns-Default
+serial,synthesis,xc7s15ftgb196-1,bms_estimator,10.0,100.0,internal,Default,544.0,380.0,8.0,0.0,1.213,0.0,0.201,0.0,,reports/VIVADO_REPORTS.md#xc7s15ftgb196-1-serial-10ns-Default-internal
+serial,route,xc7s15ftgb196-1,bms_estimator,10.0,100.0,internal,Default,510.0,380.0,8.0,0.0,1.613,0.0,0.133,0.0,True,reports/VIVADO_REPORTS.md#xc7s15ftgb196-1-serial-10ns-Default-internal

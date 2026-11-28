@@ -1,0 +1,737 @@
+{
+  "simulations": {
+    "icarus": {
+      "mlp": {
+        "pass": true,
+        "measurements": [
+          {
+            "arch": 0,
+            "real": 512,
+            "generated": 554,
+            "mismatch": 0,
+            "max_residual_difference": 0,
+            "max_soc_difference": 0,
+            "latency": 7,
+            "ii": 1,
+            "stalled": 0,
+            "cycles": 1269
+          },
+          {
+            "arch": 1,
+            "real": 512,
+            "generated": 554,
+            "mismatch": 0,
+            "max_residual_difference": 0,
+            "max_soc_difference": 0,
+            "latency": 120,
+            "ii": 121,
+            "stalled": 127515,
+            "cycles": 129236
+          }
+        ]
+      },
+      "estimator": {
+        "pass": true,
+        "measurements": [
+          {
+            "arch": 0,
+            "generated": 10073,
+            "generated_ml": 181,
+            "native": 2048,
+            "native_ml": 207,
+            "configs": 12,
+            "mismatch": 0,
+            "max_output_difference": 0,
+            "max_cc_state_difference": 0,
+            "bypass_latency": 4,
+            "bypass_ii": 1,
+            "infer_latency": 12,
+            "infer_ii": 13,
+            "stalled": 4569,
+            "cycles": 19619
+          },
+          {
+            "arch": 1,
+            "generated": 10073,
+            "generated_ml": 181,
+            "native": 2048,
+            "native_ml": 207,
+            "configs": 12,
+            "mismatch": 0,
+            "max_output_difference": 0,
+            "max_cc_state_difference": 0,
+            "bypass_latency": 4,
+            "bypass_ii": 1,
+            "infer_latency": 125,
+            "infer_ii": 126,
+            "stalled": 48300,
+            "cycles": 63802
+          }
+        ]
+      },
+      "edge_demo": {
+        "pass": true,
+        "measurements": [
+          {
+            "expected_outputs": 16,
+            "rom_passes": 2
+          }
+        ]
+      }
+    },
+    "xsim": {
+      "mlp": {
+        "pass": true,
+        "measurements": [
+          {
+            "arch": 0,
+            "real": 512,
+            "generated": 554,
+            "mismatch": 0,
+            "max_residual_difference": 0,
+            "max_soc_difference": 0,
+            "latency": 7,
+            "ii": 1,
+            "stalled": 0,
+            "cycles": 1269
+          },
+          {
+            "arch": 1,
+            "real": 512,
+            "generated": 554,
+            "mismatch": 0,
+            "max_residual_difference": 0,
+            "max_soc_difference": 0,
+            "latency": 120,
+            "ii": 121,
+            "stalled": 127515,
+            "cycles": 129236
+          }
+        ]
+      },
+      "estimator": {
+        "pass": true,
+        "measurements": [
+          {
+            "arch": 0,
+            "generated": 10073,
+            "generated_ml": 181,
+            "native": 2048,
+            "native_ml": 207,
+            "configs": 12,
+            "mismatch": 0,
+            "max_output_difference": 0,
+            "max_cc_state_difference": 0,
+            "bypass_latency": 4,
+            "bypass_ii": 1,
+            "infer_latency": 12,
+            "infer_ii": 13,
+            "stalled": 4569,
+            "cycles": 19619
+          },
+          {
+            "arch": 1,
+            "generated": 10073,
+            "generated_ml": 181,
+            "native": 2048,
+            "native_ml": 207,
+            "configs": 12,
+            "mismatch": 0,
+            "max_output_difference": 0,
+            "max_cc_state_difference": 0,
+            "bypass_latency": 4,
+            "bypass_ii": 1,
+            "infer_latency": 125,
+            "infer_ii": 126,
+            "stalled": 48300,
+            "cycles": 63802
+          }
+        ]
+      },
+      "edge_demo": {
+        "pass": true,
+        "measurements": [
+          {
+            "expected_outputs": 16,
+            "rom_passes": 2
+          }
+        ]
+      },
+      "board_post_route_functional": {
+        "pass": true,
+        "log": "reports/VERIFICATION.md"
+      }
+    }
+  },
+  "vivado_runs": [
+    {
+      "part": "xc7s15ftgb196-1",
+      "architecture": "board",
+      "period_ns": 20.0,
+      "target_mhz": 50.0,
+      "directive": "Default",
+      "scope": "board",
+      "top": "edge_bms_demo",
+      "core_only": false,
+      "tool_version": "# Vivado v2023.2 (64-bit)",
+      "synthesis": {
+        "luts": {
+          "used": 600.0,
+          "available": 8000.0,
+          "percent": 7.5
+        },
+        "ffs": {
+          "used": 363.0,
+          "available": 16000.0,
+          "percent": 2.269
+        },
+        "dsp48": {
+          "used": 8.0,
+          "available": 20.0,
+          "percent": 40.0
+        },
+        "bram36_tiles": {
+          "used": 0.0,
+          "available": 10.0,
+          "percent": 0.0
+        }
+      },
+      "synthesis_timing": {
+        "wns_ns": 11.338,
+        "tns_ns": 0.0,
+        "setup_failing_endpoints": 0.0,
+        "setup_endpoints": 1486.0,
+        "whs_ns": 0.007,
+        "ths_ns": 0.0,
+        "hold_failing_endpoints": 0.0,
+        "hold_endpoints": 1486.0,
+        "wpws_ns": 8.75,
+        "tpws_ns": 0.0,
+        "pulse_failing_endpoints": 0.0,
+        "pulse_endpoints": 411.0
+      },
+      "route": {
+        "luts": {
+          "used": 562.0,
+          "available": 8000.0,
+          "percent": 7.025
+        },
+        "ffs": {
+          "used": 363.0,
+          "available": 16000.0,
+          "percent": 2.269
+        },
+        "dsp48": {
+          "used": 8.0,
+          "available": 20.0,
+          "percent": 40.0
+        },
+        "bram36_tiles": {
+          "used": 0.0,
+          "available": 10.0,
+          "percent": 0.0
+        }
+      },
+      "route_timing": {
+        "wns_ns": 9.488,
+        "tns_ns": 0.0,
+        "setup_failing_endpoints": 0.0,
+        "setup_endpoints": 1486.0,
+        "whs_ns": 0.037,
+        "ths_ns": 0.0,
+        "hold_failing_endpoints": 0.0,
+        "hold_endpoints": 1486.0,
+        "wpws_ns": 8.75,
+        "tpws_ns": 0.0,
+        "pulse_failing_endpoints": 0.0,
+        "pulse_endpoints": 411.0
+      },
+      "routed": true,
+      "timing_met": true,
+      "drc_violations_by_severity": {
+        "Warning": 6
+      },
+      "errors": [],
+      "critical_warnings": [
+        "CRITICAL WARNING: [Common 17-741] No write access right to the local Tcl store at 'C'. XilinxTclStore is reverted to the installation area. If you want to use local Tcl Store, please change the access right and relaunch Vivado."
+      ],
+      "artifact_dir": "build/vivado/xc7s15ftgb196-1-board-20ns-Default",
+      "synth_checkpoint": "build/vivado/xc7s15ftgb196-1-board-20ns-Default/synth.dcp",
+      "route_checkpoint": "build/vivado/xc7s15ftgb196-1-board-20ns-Default/route.dcp",
+      "bitstream": {
+        "bytes": 538953,
+        "path": "build/vivado/xc7s15ftgb196-1-board-20ns-Default/edge_bms_demo.bit",
+        "sha256": "4df2f8f8eaeec65dc79a601e55796faa54c6a0b7ac13302cdb045fffa29aa170"
+      },
+      "evidence": "reports/VIVADO_REPORTS.md#xc7s15ftgb196-1-board-20ns-Default"
+    },
+    {
+      "part": "xc7s15ftgb196-1",
+      "architecture": "parallel",
+      "period_ns": 10.0,
+      "target_mhz": 100.0,
+      "directive": "Default",
+      "scope": "io_model",
+      "top": "bms_estimator",
+      "core_only": true,
+      "tool_version": "# Vivado v2023.2 (64-bit)",
+      "synthesis": {
+        "luts": {
+          "used": 4833.0,
+          "available": 8000.0,
+          "percent": 60.413
+        },
+        "ffs": {
+          "used": 2334.0,
+          "available": 16000.0,
+          "percent": 14.588
+        },
+        "dsp48": {
+          "used": 18.0,
+          "available": 20.0,
+          "percent": 90.0
+        },
+        "bram36_tiles": {
+          "used": 0.0,
+          "available": 10.0,
+          "percent": 0.0
+        }
+      },
+      "synthesis_timing": {
+        "wns_ns": 0.651,
+        "tns_ns": 0.0,
+        "setup_failing_endpoints": 0.0,
+        "setup_endpoints": 5738.0,
+        "whs_ns": -0.106,
+        "ths_ns": -15.266,
+        "hold_failing_endpoints": 243.0,
+        "hold_endpoints": 5738.0,
+        "wpws_ns": 4.5,
+        "tpws_ns": 0.0,
+        "pulse_failing_endpoints": 0.0,
+        "pulse_endpoints": 2345.0
+      },
+      "route": {
+        "luts": {
+          "used": 4200.0,
+          "available": 8000.0,
+          "percent": 52.5
+        },
+        "ffs": {
+          "used": 2288.0,
+          "available": 16000.0,
+          "percent": 14.3
+        },
+        "dsp48": {
+          "used": 18.0,
+          "available": 20.0,
+          "percent": 90.0
+        },
+        "bram36_tiles": {
+          "used": 0.0,
+          "available": 10.0,
+          "percent": 0.0
+        }
+      },
+      "route_timing": {
+        "wns_ns": 0.484,
+        "tns_ns": 0.0,
+        "setup_failing_endpoints": 0.0,
+        "setup_endpoints": 5683.0,
+        "whs_ns": -0.302,
+        "ths_ns": -17.683,
+        "hold_failing_endpoints": 236.0,
+        "hold_endpoints": 5683.0,
+        "wpws_ns": 4.5,
+        "tpws_ns": 0.0,
+        "pulse_failing_endpoints": 0.0,
+        "pulse_endpoints": 2299.0
+      },
+      "routed": true,
+      "timing_met": false,
+      "drc_violations_by_severity": {
+        "Warning": 4
+      },
+      "errors": [],
+      "critical_warnings": [
+        "CRITICAL WARNING: [Common 17-741] No write access right to the local Tcl store at 'C'. XilinxTclStore is reverted to the installation area. If you want to use local Tcl Store, please change the access right and relaunch Vivado."
+      ],
+      "artifact_dir": "build/vivado/xc7s15ftgb196-1-parallel-10ns-Default",
+      "synth_checkpoint": "build/vivado/xc7s15ftgb196-1-parallel-10ns-Default/synth.dcp",
+      "route_checkpoint": "build/vivado/xc7s15ftgb196-1-parallel-10ns-Default/route.dcp",
+      "bitstream": null,
+      "simulated_performance": {
+        "standalone": {
+          "latency_cycles": 7,
+          "ii_cycles": 1,
+          "latency_at_constraint_ns": 70.0,
+          "throughput_at_constraint_per_s": 100000000.0
+        },
+        "bypass": {
+          "latency_cycles": 4,
+          "ii_cycles": 1,
+          "latency_at_constraint_ns": 40.0,
+          "throughput_at_constraint_per_s": 100000000.0
+        },
+        "infer": {
+          "latency_cycles": 12,
+          "ii_cycles": 13,
+          "latency_at_constraint_ns": 120.0,
+          "throughput_at_constraint_per_s": 7692307.692307692
+        }
+      },
+      "evidence": "reports/VIVADO_REPORTS.md#xc7s15ftgb196-1-parallel-10ns-Default"
+    },
+    {
+      "part": "xc7s15ftgb196-1",
+      "architecture": "parallel",
+      "period_ns": 10.0,
+      "target_mhz": 100.0,
+      "directive": "Default",
+      "scope": "internal",
+      "top": "bms_estimator",
+      "core_only": true,
+      "tool_version": "# Vivado v2023.2 (64-bit)",
+      "synthesis": {
+        "luts": {
+          "used": 4833.0,
+          "available": 8000.0,
+          "percent": 60.413
+        },
+        "ffs": {
+          "used": 2334.0,
+          "available": 16000.0,
+          "percent": 14.588
+        },
+        "dsp48": {
+          "used": 18.0,
+          "available": 20.0,
+          "percent": 90.0
+        },
+        "bram36_tiles": {
+          "used": 0.0,
+          "available": 10.0,
+          "percent": 0.0
+        }
+      },
+      "synthesis_timing": {
+        "wns_ns": 0.525,
+        "tns_ns": 0.0,
+        "setup_failing_endpoints": 0.0,
+        "setup_endpoints": 5405.0,
+        "whs_ns": 0.275,
+        "ths_ns": 0.0,
+        "hold_failing_endpoints": 0.0,
+        "hold_endpoints": 5405.0,
+        "wpws_ns": 4.5,
+        "tpws_ns": 0.0,
+        "pulse_failing_endpoints": 0.0,
+        "pulse_endpoints": 2345.0
+      },
+      "route": {
+        "luts": {
+          "used": 4202.0,
+          "available": 8000.0,
+          "percent": 52.525
+        },
+        "ffs": {
+          "used": 2288.0,
+          "available": 16000.0,
+          "percent": 14.3
+        },
+        "dsp48": {
+          "used": 18.0,
+          "available": 20.0,
+          "percent": 90.0
+        },
+        "bram36_tiles": {
+          "used": 0.0,
+          "available": 10.0,
+          "percent": 0.0
+        }
+      },
+      "route_timing": {
+        "wns_ns": 0.478,
+        "tns_ns": 0.0,
+        "setup_failing_endpoints": 0.0,
+        "setup_endpoints": 5350.0,
+        "whs_ns": 0.127,
+        "ths_ns": 0.0,
+        "hold_failing_endpoints": 0.0,
+        "hold_endpoints": 5350.0,
+        "wpws_ns": 4.5,
+        "tpws_ns": 0.0,
+        "pulse_failing_endpoints": 0.0,
+        "pulse_endpoints": 2299.0
+      },
+      "routed": true,
+      "timing_met": true,
+      "drc_violations_by_severity": {
+        "Warning": 4
+      },
+      "errors": [],
+      "critical_warnings": [
+        "CRITICAL WARNING: [Common 17-741] No write access right to the local Tcl store at 'C'. XilinxTclStore is reverted to the installation area. If you want to use local Tcl Store, please change the access right and relaunch Vivado."
+      ],
+      "artifact_dir": "build/vivado/xc7s15ftgb196-1-parallel-10ns-Default-internal",
+      "synth_checkpoint": "build/vivado/xc7s15ftgb196-1-parallel-10ns-Default-internal/synth.dcp",
+      "route_checkpoint": "build/vivado/xc7s15ftgb196-1-parallel-10ns-Default-internal/route.dcp",
+      "bitstream": null,
+      "simulated_performance": {
+        "standalone": {
+          "latency_cycles": 7,
+          "ii_cycles": 1,
+          "latency_at_constraint_ns": 70.0,
+          "throughput_at_constraint_per_s": 100000000.0
+        },
+        "bypass": {
+          "latency_cycles": 4,
+          "ii_cycles": 1,
+          "latency_at_constraint_ns": 40.0,
+          "throughput_at_constraint_per_s": 100000000.0
+        },
+        "infer": {
+          "latency_cycles": 12,
+          "ii_cycles": 13,
+          "latency_at_constraint_ns": 120.0,
+          "throughput_at_constraint_per_s": 7692307.692307692
+        }
+      },
+      "evidence": "reports/VIVADO_REPORTS.md#xc7s15ftgb196-1-parallel-10ns-Default-internal"
+    },
+    {
+      "part": "xc7s15ftgb196-1",
+      "architecture": "serial",
+      "period_ns": 10.0,
+      "target_mhz": 100.0,
+      "directive": "Default",
+      "scope": "io_model",
+      "top": "bms_estimator",
+      "core_only": true,
+      "tool_version": "# Vivado v2023.2 (64-bit)",
+      "synthesis": {
+        "luts": {
+          "used": 544.0,
+          "available": 8000.0,
+          "percent": 6.8
+        },
+        "ffs": {
+          "used": 380.0,
+          "available": 16000.0,
+          "percent": 2.375
+        },
+        "dsp48": {
+          "used": 8.0,
+          "available": 20.0,
+          "percent": 40.0
+        },
+        "bram36_tiles": {
+          "used": 0.0,
+          "available": 10.0,
+          "percent": 0.0
+        }
+      },
+      "synthesis_timing": {
+        "wns_ns": 1.057,
+        "tns_ns": 0.0,
+        "setup_failing_endpoints": 0.0,
+        "setup_endpoints": 1605.0,
+        "whs_ns": -0.106,
+        "ths_ns": -13.0,
+        "hold_failing_endpoints": 188.0,
+        "hold_endpoints": 1605.0,
+        "wpws_ns": 3.75,
+        "tpws_ns": 0.0,
+        "pulse_failing_endpoints": 0.0,
+        "pulse_endpoints": 427.0
+      },
+      "route": {
+        "luts": {
+          "used": 508.0,
+          "available": 8000.0,
+          "percent": 6.35
+        },
+        "ffs": {
+          "used": 380.0,
+          "available": 16000.0,
+          "percent": 2.375
+        },
+        "dsp48": {
+          "used": 8.0,
+          "available": 20.0,
+          "percent": 40.0
+        },
+        "bram36_tiles": {
+          "used": 0.0,
+          "available": 10.0,
+          "percent": 0.0
+        }
+      },
+      "route_timing": {
+        "wns_ns": 1.038,
+        "tns_ns": 0.0,
+        "setup_failing_endpoints": 0.0,
+        "setup_endpoints": 1605.0,
+        "whs_ns": -0.302,
+        "ths_ns": -14.126,
+        "hold_failing_endpoints": 186.0,
+        "hold_endpoints": 1605.0,
+        "wpws_ns": 3.75,
+        "tpws_ns": 0.0,
+        "pulse_failing_endpoints": 0.0,
+        "pulse_endpoints": 427.0
+      },
+      "routed": true,
+      "timing_met": false,
+      "drc_violations_by_severity": {
+        "Warning": 7
+      },
+      "errors": [],
+      "critical_warnings": [
+        "CRITICAL WARNING: [Common 17-741] No write access right to the local Tcl store at 'C'. XilinxTclStore is reverted to the installation area. If you want to use local Tcl Store, please change the access right and relaunch Vivado."
+      ],
+      "artifact_dir": "build/vivado/xc7s15ftgb196-1-serial-10ns-Default",
+      "synth_checkpoint": "build/vivado/xc7s15ftgb196-1-serial-10ns-Default/synth.dcp",
+      "route_checkpoint": "build/vivado/xc7s15ftgb196-1-serial-10ns-Default/route.dcp",
+      "bitstream": null,
+      "simulated_performance": {
+        "standalone": {
+          "latency_cycles": 120,
+          "ii_cycles": 121,
+          "latency_at_constraint_ns": 1200.0,
+          "throughput_at_constraint_per_s": 826446.2809917355
+        },
+        "bypass": {
+          "latency_cycles": 4,
+          "ii_cycles": 1,
+          "latency_at_constraint_ns": 40.0,
+          "throughput_at_constraint_per_s": 100000000.0
+        },
+        "infer": {
+          "latency_cycles": 125,
+          "ii_cycles": 126,
+          "latency_at_constraint_ns": 1250.0,
+          "throughput_at_constraint_per_s": 793650.7936507936
+        }
+      },
+      "evidence": "reports/VIVADO_REPORTS.md#xc7s15ftgb196-1-serial-10ns-Default"
+    },
+    {
+      "part": "xc7s15ftgb196-1",
+      "architecture": "serial",
+      "period_ns": 10.0,
+      "target_mhz": 100.0,
+      "directive": "Default",
+      "scope": "internal",
+      "top": "bms_estimator",
+      "core_only": true,
+      "tool_version": "# Vivado v2023.2 (64-bit)",
+      "synthesis": {
+        "luts": {
+          "used": 544.0,
+          "available": 8000.0,
+          "percent": 6.8
+        },
+        "ffs": {
+          "used": 380.0,
+          "available": 16000.0,
+          "percent": 2.375
+        },
+        "dsp48": {
+          "used": 8.0,
+          "available": 20.0,
+          "percent": 40.0
+        },
+        "bram36_tiles": {
+          "used": 0.0,
+          "available": 10.0,
+          "percent": 0.0
+        }
+      },
+      "synthesis_timing": {
+        "wns_ns": 1.213,
+        "tns_ns": 0.0,
+        "setup_failing_endpoints": 0.0,
+        "setup_endpoints": 1318.0,
+        "whs_ns": 0.201,
+        "ths_ns": 0.0,
+        "hold_failing_endpoints": 0.0,
+        "hold_endpoints": 1318.0,
+        "wpws_ns": 3.75,
+        "tpws_ns": 0.0,
+        "pulse_failing_endpoints": 0.0,
+        "pulse_endpoints": 427.0
+      },
+      "route": {
+        "luts": {
+          "used": 510.0,
+          "available": 8000.0,
+          "percent": 6.375
+        },
+        "ffs": {
+          "used": 380.0,
+          "available": 16000.0,
+          "percent": 2.375
+        },
+        "dsp48": {
+          "used": 8.0,
+          "available": 20.0,
+          "percent": 40.0
+        },
+        "bram36_tiles": {
+          "used": 0.0,
+          "available": 10.0,
+          "percent": 0.0
+        }
+      },
+      "route_timing": {
+        "wns_ns": 1.613,
+        "tns_ns": 0.0,
+        "setup_failing_endpoints": 0.0,
+        "setup_endpoints": 1318.0,
+        "whs_ns": 0.133,
+        "ths_ns": 0.0,
+        "hold_failing_endpoints": 0.0,
+        "hold_endpoints": 1318.0,
+        "wpws_ns": 3.75,
+        "tpws_ns": 0.0,
+        "pulse_failing_endpoints": 0.0,
+        "pulse_endpoints": 427.0
+      },
+      "routed": true,
+      "timing_met": true,
+      "drc_violations_by_severity": {
+        "Warning": 7
+      },
+      "errors": [],
+      "critical_warnings": [
+        "CRITICAL WARNING: [Common 17-741] No write access right to the local Tcl store at 'C'. XilinxTclStore is reverted to the installation area. If you want to use local Tcl Store, please change the access right and relaunch Vivado."
+      ],
+      "artifact_dir": "build/vivado/xc7s15ftgb196-1-serial-10ns-Default-internal",
+      "synth_checkpoint": "build/vivado/xc7s15ftgb196-1-serial-10ns-Default-internal/synth.dcp",
+      "route_checkpoint": "build/vivado/xc7s15ftgb196-1-serial-10ns-Default-internal/route.dcp",
+      "bitstream": null,
+      "simulated_performance": {
+        "standalone": {
+          "latency_cycles": 120,
+          "ii_cycles": 121,
+          "latency_at_constraint_ns": 1200.0,
+          "throughput_at_constraint_per_s": 826446.2809917355
+        },
+        "bypass": {
+          "latency_cycles": 4,
+          "ii_cycles": 1,
+          "latency_at_constraint_ns": 40.0,
+          "throughput_at_constraint_per_s": 100000000.0
+        },
+        "infer": {
+          "latency_cycles": 125,
+          "ii_cycles": 126,
+          "latency_at_constraint_ns": 1250.0,
+          "throughput_at_constraint_per_s": 793650.7936507936
+        }
+      },
+      "evidence": "reports/VIVADO_REPORTS.md#xc7s15ftgb196-1-serial-10ns-Default-internal"
+    }
+  ]
+}
